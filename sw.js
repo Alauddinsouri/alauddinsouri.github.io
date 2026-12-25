@@ -3,7 +3,7 @@
  * - Code, pictures, fonts, flags, icons: saved after the first visit and served at once.
  * - CV files: served from the saved copy and refreshed in the background.
  * A new version waits until the page asks it to take over ("Refresh" in the notice). */
-const VERSION = "20261225201132";
+const VERSION = "20261225203003";
 const CACHE = `souri-${VERSION}`;
 const CORE = ["/", "/manifest.webmanifest", "/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png", "/alauddin-souri.jpg"];
 
